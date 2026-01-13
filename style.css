@@ -8,10 +8,14 @@
   color: #333333;
 }
 
+body {
+  background-color: #f5f4f0;
+}
+
 #page {
   box-sizing: border-box;
   width: 1120px;
-  margin: 88px auto;
+  margin: 88px auto 65px;
 }
 
 #page h4 {
@@ -113,4 +117,17 @@ img {
 
 .info-busan {
   text-align: center;
+}
+
+footer {
+  text-align: center;
+  font-family: "Alice", serif;
+  margin-bottom: 48px;
+  color: #333333;
+}
+
+footer img {
+  vertical-align: middle;
+  width: 16px;
+  height: 16px;
 }

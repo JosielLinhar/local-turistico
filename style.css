@@ -29,6 +29,7 @@
 
 #page h1 {
   margin-bottom: 40px;
+  font-size: 36px;
 }
 
 h1,
@@ -68,6 +69,7 @@ img {
 
 .title-list h2 {
   margin-bottom: 8px;
+  font-size: 32px;
 }
 
 .list-item {
@@ -77,6 +79,7 @@ img {
 .list-item h3 {
   margin-bottom: 4px;
   margin-left: 6px;
+  font-size: 28px;
 }
 
 .list-item p {
@@ -106,4 +109,8 @@ img {
 
 .list-item ul li .orange {
   color: #e95e10;
+}
+
+.info-busan {
+  text-align: center;
 }
